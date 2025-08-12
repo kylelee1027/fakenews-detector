@@ -1,0 +1,14 @@
+# requirements.txt
+transformers==4.*
+torch
+datasets
+scikit-learn
+pandas
+numpy
+lime
+streamlit
+supabase
+python-dotenv
+readability-lxml
+beautifulsoup4
+httpx
